@@ -1,0 +1,19 @@
+## 構成
+
+```
+   └── 📂 Renderer/
+        |
+        ├── 📂 Graphics/  // グラフィックスAPI関連の低レベルな処理
+        │   ├── 📂 Buffer/  // GPUバッファ関連
+        │   └── ...
+        |
+        ├── 📂 Assimp/  // Assimpを用いた3D Modelの読み込み関連
+        |
+        ├── 📂 StandardShader/  // DefaultのShader関連
+        │   ├── 📂 Shader/ 
+        │   └── 📂 Struct/
+        |
+        ├── 📂 Texture/  // Textureの読み込み関連
+        |
+        └── Engine.h/.cpp // レンダリングを行うベースクラス
+```
