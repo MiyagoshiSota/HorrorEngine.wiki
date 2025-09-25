@@ -1,9 +1,10 @@
-PipelineManager・・・RenderPathを順番に処理してレンダリングを行っていく。複数のRenderPathと単一のRenderContexを持っている。
+## 詳細
+**PipelineManager** : RenderPathを順番に処理してレンダリングを行っていく。複数のRenderPathと単一のRenderContexを持っている。
 
-RenderContext・・・RenderTargetを管理する場所。RenderTargetの登録や取得を行える。
-RenderTarget・・・各RenderPathのRTV、SRVを作成するクラス。
+**RenderContext** : RenderTargetを管理する場所。RenderTargetの登録や取得を行える。
+**RenderTarget** : 各RenderPathのRTV、SRVを作成するクラス。
 
-RenderPass・・・自作の描画処理を書くクラス。前段階のRenderTargetを読み込んで、いろいろして、RenderTargetに書き込んでいく。
+**RenderPass** : 自作の描画処理を書くクラス。前段階のRenderTargetを読み込んで、いろいろして、RenderTargetに書き込んでいく。
 
 ## 構成
 
