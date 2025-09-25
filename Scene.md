@@ -1,5 +1,5 @@
 ## 概要
-Sceneに関するSceneやCameなどの基底クラスをおいている場所
+Scene作成に関するSceneやGameObjectなどの基底クラスをおいている場所
 
 ## 構成
 ```
