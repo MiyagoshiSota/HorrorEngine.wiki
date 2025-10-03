@@ -7,6 +7,9 @@
 
 **RenderPass** : 自作の描画処理を書く。前段階のRenderTargetを読み込んで、いろいろして、RenderTargetに書き込んでいく。`Renderer/RenderPass/IRenderPass.h`をインクルードすることで自作可能。
 
+**PipelineManager**: PassやRenderContextの管理を行うクラス。`Renderer/PipelineManager/IPipelineManager`で自作可能。\
+**PipelineStateManager**: PSOやルートシグネチャの管理を行うクラス。
+
 ## 構成
 
 ```
