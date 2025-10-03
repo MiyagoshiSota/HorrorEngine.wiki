@@ -1,10 +1,11 @@
 ## 詳細
-**PipelineManager** : RenderPathを順番に処理してレンダリングを行っていく。複数のRenderPathと単一のRenderContexを持っている。
+**PipelineManager** : RenderPathを順番に処理してレンダリングを行っていく。複数のRenderPathと単一のRenderContexを持っている。`Renderer/PipelineManager/IPipelineManager.h`をインクルードすることで自作可能。
+
 
 **RenderContext** : RenderTargetを管理する場所。RenderTargetの登録や取得を行える。 \
-**RenderTarget** : 各RenderPathのRTV、SRVを作成するクラス。
+**RenderTarget** : 各RenderPathのRTV、SRVなどを作成する。`Renderer/Target/ITargetBase.h`をインクルードすることで自作可能。
 
-**RenderPass** : 自作の描画処理を書くクラス。前段階のRenderTargetを読み込んで、いろいろして、RenderTargetに書き込んでいく。
+**RenderPass** : 自作の描画処理を書く。前段階のRenderTargetを読み込んで、いろいろして、RenderTargetに書き込んでいく。`Renderer/RenderPass/IRenderPass.h`をインクルードすることで自作可能。
 
 ## 構成
 
@@ -22,6 +23,14 @@
         │   └── 📂 Struct/
         |
         ├── 📂 Texture/  // Textureの読み込み関連
+        |
+        ├── 📂 PipelineManager/  // PiplineManager関連
+        |
+        ├── 📂 RenderContext/  // RenderContext関連
+        |
+        ├── 📂 RenderPass/  // RenderPass関連
+        |
+        ├── 📂 Target/  // Target関連
         |
         └── Engine.h/.cpp // 描画エンジンの作成などを行うベースクラス
 ```
