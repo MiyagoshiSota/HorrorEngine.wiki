@@ -3,7 +3,7 @@
 
 
 **RenderContext** : RenderTargetを管理する場所。RenderTargetの登録や取得を行える。 \
-**RenderTarget** : 各RenderPathのRTV、SRVなどを作成する。`Renderer/Target/ITargetBase.h`をインクルードすることで自作可能。
+**Target** : 各RenderPathのRTV、SRVなどを作成する。`Renderer/Target/ITargetBase.h`をインクルードすることで自作可能。
 
 **RenderPass** : 自作の描画処理を書く。前段階のRenderTargetを読み込んで、いろいろして、RenderTargetに書き込んでいく。`Renderer/RenderPass/IRenderPass.h`をインクルードすることで自作可能。
 
