@@ -13,6 +13,26 @@
 ## 詳細
 Rigidbodyコンポーネントをオブジェクトに設定することでPhysicsシステムを有効化することができる。
 
+"type": "Rigidbody" → Rigidbodyコンポーネントであることを明示 \
+"isGravityEnabled" : bool(true,false) → 重力の有効・無効 \
+"bodyTyp" : str(STATIC,DYNAMIC,KINEMATIC) → オブジェクトの振る舞い \
+
+"isCollider" struct(shapeType,AdvancedSettings) → Colliderの設定 \
+Capsule -> height(float),radius(float) \
+Box -> x(float),y(float),z(float) \
+Sphere -> radius(float)
+
+```
+"type": "Rigidbody", 
+"isGravityEnabled": false,
+"bodyType": "STATIC",
+"isCollider": {
+   "shape": "Capsule",
+   "height": 10,
+   "radius": 30
+}
+```
+
 ## 構成
 
 ```
