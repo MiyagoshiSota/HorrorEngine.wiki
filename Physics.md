@@ -22,7 +22,8 @@ Capsule -> height(float),radius(float) \
 Box -> x(float),y(float),z(float) \
 Sphere -> radius(float)
 
-```
+example.json
+```json
 "type": "Rigidbody", 
 "isGravityEnabled": false,
 "bodyType": "STATIC",
