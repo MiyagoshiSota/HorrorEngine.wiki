@@ -15,7 +15,7 @@ Rigidbodyコンポーネントをオブジェクトに設定することでPhysi
 
 "type": "Rigidbody" → Rigidbodyコンポーネントであることを明示 \
 "isGravityEnabled" : bool(true,false) → 重力の有効・無効 \
-"bodyTyp" : str(STATIC,DYNAMIC,KINEMATIC) → オブジェクトの振る舞い \
+"bodyTyp" : str(STATIC,DYNAMIC,KINEMATIC) → オブジェクトの振る舞い 
 
 "isCollider" struct(shapeType,AdvancedSettings) → Colliderの設定 \
 Capsule -> height(float),radius(float) \
