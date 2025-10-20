@@ -2,20 +2,6 @@
 
 <img width="1000" height="450" alt="スクリーンショット 2025-10-21 010418" src="https://github.com/user-attachments/assets/58bdfe7c-ab60-45b8-8059-5965d7ec71a2" />
 
-## 🧩 基本構造
-
-```
-Game
- ┗ Day
-     ┣ BeforeWork
-     ┣ InWork
-     ┗ AfterWork
-         ┗ Works[]
-              ┗ WorkFlow[]
-                   ┗ Tasks[]
-                        ┗ (Target × Action → Reward)
-```
-
 ---
 
 ### 🗓️ Day
