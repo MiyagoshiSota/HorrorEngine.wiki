@@ -16,6 +16,7 @@ https://youtu.be/Ckjz-Tf6ZJo?t=162
 ## アンチエイリアシングとは
 このエイリアシングを取り除くのが"アンチ"エイリアシングである。
 有名なものにSSAAやMSAAなどがある。
+今回は負荷を考えMSAAのみ実装している。
 
 ## SSAA (Super-Sampling Anti-Aliasing)
 ### 概要
