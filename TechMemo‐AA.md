@@ -3,7 +3,7 @@
 
 ## はじめに
 以下のようにジャギジャギしているのを直したい。
-<img alt="スクリーンショット 2025-11-21 130307" src="https://github.com/user-attachments/assets/051adae8-6e0c-4728-9501-823b73056c5b" />
+<img alt="スクリーンショット 2025-11-20 201348" src="https://github.com/user-attachments/assets/a59b2a77-4de2-4895-a93f-7be3efefd7ad" />
 
 ## エイリアシングとは
 ピクセル単位では1ピクセルよりも小さい部分は描画できない。
@@ -61,7 +61,8 @@ SSAAと同様にピクセルをサブピクセルに分割しますが、色の�
 
 ### 結果
 
-想像していた以上に、エイリアシングがきっちり消え、smoothになったと思う。
+想像していた以上に、エイリアシングがきっちり消え、smoothになった印象がある。\
+電信柱の電線や看板など遠くのほうを見てみると違いを認識しやすいと思う。
 
 https://github.com/user-attachments/assets/93516d4d-0843-4977-af87-d8337fc75c7c
 
