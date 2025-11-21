@@ -3,7 +3,7 @@
 
 ## はじめに
 以下のようにジャギジャギしているのを直したい。
-<img width="170*4" height="100" alt="スクリーンショット 2025-11-21 130307" src="https://github.com/user-attachments/assets/051adae8-6e0c-4728-9501-823b73056c5b" />
+<img alt="スクリーンショット 2025-11-21 130307" src="https://github.com/user-attachments/assets/051adae8-6e0c-4728-9501-823b73056c5b" />
 
 ## エイリアシングとは
 ピクセル単位では1ピクセルよりも小さい部分は描画できない。
