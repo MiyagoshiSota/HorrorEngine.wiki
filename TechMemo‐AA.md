@@ -61,6 +61,8 @@ SSAAと同様にピクセルをサブピクセルに分割しますが、色の�
 
 ### 結果
 
+smoothになって良き
+
 https://github.com/user-attachments/assets/93516d4d-0843-4977-af87-d8337fc75c7c
 
 <img alt="スクリーンショット 2025-11-21 17 32 28" src="https://github.com/user-attachments/assets/e5b0a0e1-5985-4e53-9855-5a6d0e7b1152" />
