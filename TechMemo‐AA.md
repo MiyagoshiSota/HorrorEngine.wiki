@@ -61,7 +61,7 @@ SSAAと同様にピクセルをサブピクセルに分割しますが、色の�
 
 ### 結果
 
-smoothになって良き
+想像していた以上に、エイリアシングがきっちり消え、smoothになったと思う。
 
 https://github.com/user-attachments/assets/93516d4d-0843-4977-af87-d8337fc75c7c
 
