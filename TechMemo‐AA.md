@@ -1,6 +1,3 @@
-## 参考にさせていただいたサイト
-[ 【DX12】SSAAとMSAAを実装してみる！【ゆっくり】 ](https://www.youtube.com/watch?v=Ckjz-Tf6ZJo)
-
 ## はじめに
 以下のようにジャギジャギしているのを直したい。
 <img alt="スクリーンショット 2025-11-20 201348" src="https://github.com/user-attachments/assets/a59b2a77-4de2-4895-a93f-7be3efefd7ad" />
@@ -68,4 +65,5 @@ https://github.com/user-attachments/assets/93516d4d-0843-4977-af87-d8337fc75c7c
 
 <img alt="スクリーンショット 2025-11-21 17 32 28" src="https://github.com/user-attachments/assets/e5b0a0e1-5985-4e53-9855-5a6d0e7b1152" />
 
-
+## 参考にさせていただいたサイト
+[ 【DX12】SSAAとMSAAを実装してみる！【ゆっくり】 ](https://www.youtube.com/watch?v=Ckjz-Tf6ZJo)
