@@ -1,6 +1,5 @@
 ## ViewPortのアスペクト比
 なんか横に引き伸ばされてるな～という印象があったので調査。\
-<img alt="befor" src="https://github.com/user-attachments/assets/d5dc10e2-7563-4307-a4f0-026698408e75" />
 
 ViewPort周りのアスペクト比設定にて以下のコードを発見 \
 `m_Aspect = WINDOW_WIDTH / WINDOW_HEIGHT;` 
@@ -11,3 +10,5 @@ ViewPort周りのアスペクト比設定にて以下のコードを発見 \
 `m_Aspect = static_cast<float>(WINDOW_WIDTH) / static_cast<float>(WINDOW_HEIGHT);` 
 
 かなり初歩的なミスだったが、かなり見た目に差が出るので自戒の意を込めてメモ
+
+<img alt="aspect-bug" src="https://github.com/user-attachments/assets/06aa3096-7ed4-4a7f-b0c1-b2409476116d" />
