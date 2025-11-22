@@ -15,6 +15,9 @@ https://github.com/user-attachments/assets/41fa2b8c-766b-4734-9915-9edf4472342e
 この現象をシミュレーションしたものがBloomである。
 
 ## 実装
+### 全体の流れ
+<img alt="image" src="https://github.com/user-attachments/assets/e3102747-2d22-4ca1-9aaa-3969e2ed3ce0" />
+
 ### 1. 高輝度部分の抽出
 レンダリングされたシーン画像から一定の明るさを超えた部分だけを切り出す。\
 HDRレンダリング環境下で行われ、輝度が1.0を超えるような明るいピクセルだけを抽出する。
