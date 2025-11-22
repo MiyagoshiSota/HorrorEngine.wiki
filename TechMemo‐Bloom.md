@@ -2,6 +2,8 @@
 より写実的な表現に近づけるためにBloomを実装する。
 <img alt="before" src="https://github.com/user-attachments/assets/d276080d-7b7f-4150-a66d-43496703bce9" />
 
+結果としてこんな感じになった。
+<img alt="result" src="https://github.com/user-attachments/assets/e3ca8ea5-e47f-45ee-ad85-0ba96e0a8a21" />
 
 ## Bloomについて
 一言でいうと「強い光が周囲に溢れ出し、ふわっと光輝いて見える現象」である。
