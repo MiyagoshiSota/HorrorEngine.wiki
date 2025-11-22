@@ -3,7 +3,10 @@
 <img alt="before" src="https://github.com/user-attachments/assets/d276080d-7b7f-4150-a66d-43496703bce9" />
 
 結果としてこんな感じになった。
+
 <img alt="result" src="https://github.com/user-attachments/assets/e3ca8ea5-e47f-45ee-ad85-0ba96e0a8a21" />
+
+https://github.com/user-attachments/assets/41fa2b8c-766b-4734-9915-9edf4472342e
 
 ## Bloomについて
 一言でいうと「強い光が周囲に溢れ出し、ふわっと光輝いて見える現象」である。
@@ -58,8 +61,7 @@ float4 main(float4 position : SV_POSITION, float2 uv : TEXCOORD0) : SV_TARGET
 今回は、標準的かつ効率的なセパラブル・ガウシアンブラーを実装した。\
 シーンをレンダリングしたRTをダウンサンプルし、そのRTに対して縦と横に1回ずつブラーをかけそれぞれをTempRTに保存する。
 
-<details>
-<summary>ガウス重み係数について</summary>
+### ガウス重み係数について
 
 この係数は「そのピクセルの色を、どれくらいの割合で混ぜるか？」という影響力を表している。
 
@@ -74,8 +76,8 @@ float4 main(float4 position : SV_POSITION, float2 uv : TEXCOORD0) : SV_TARGET
 ![licensed-image](https://github.com/user-attachments/assets/55787508-5692-4234-96cd-7ceca53678a0)
 
 なぜこの形なのかというと、自然界の光の拡散やボケは、中心が一番明るく、距離が離れるにつれて滑らかに薄くなっていくからである。この「滑らかな減衰」を表現するために、この釣り鐘型の数値セットが使われる。
-</details>
 
+### 結果
 <img alt="blur" src="https://github.com/user-attachments/assets/5d2353e0-5deb-4409-8698-1e2dceb8bcbe" />
 
 ```GaussianBlurPS.hlsl
@@ -118,8 +120,7 @@ float4 main(float4 position : SV_POSITION, float2 uv : TEXCOORD0) : SV_TARGET
 ### 3. 合成
 ぼかした画像を、元のシーン画像に加算合成する。最後にトーンマッピングを行い、モニタに表示できるLDRに落とし込む。
 
-<details>
-<summary>トーンマッピングについて</summary>
+### トーンマッピングについて
 従来のLDRでは、色の明るさを0 ~ 255(0.0 ~ 1.0)の範囲で管理していた。
 しかし、これだと「白い紙の明るさ = 1.0」「蛍光灯の明るさ = 1.0」「太陽の明るさ = 1.0」という風に内部データ上で同じ明るさとして扱われてしまう。
 
@@ -209,7 +210,12 @@ float3 GTTonemap(float3 x) {
     return T * w0 + L * w1 + S * w2;
 }
 ```
-</details>
+
+### 結果
+結構 Good Kanji
+<img alt="result" src="https://github.com/user-attachments/assets/c16c368b-0cb1-44f6-9c2b-1aa25fab835f" />
+
+https://github.com/user-attachments/assets/41fa2b8c-766b-4734-9915-9edf4472342e
 
 ```a.hlsl
 Texture2D g_SceneTexture : register(t0);
