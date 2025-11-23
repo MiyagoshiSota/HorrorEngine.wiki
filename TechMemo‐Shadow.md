@@ -9,6 +9,28 @@
 ## ラスタライズベース
 ### Shadow Mapping
 #### Simple Shadow Mapping
+##### 1. ライト視点でのデプスマップを作成する
+まず、ライト視点での深度をテクスチャに書き込む。
+<img alt="image" src="https://github.com/user-attachments/assets/114c4ae7-4c4a-4f6e-80cf-f7a688efab0a" />
+
+##### 2. カメラ視点から見たピクセルと、1のデプスマップとを比較する
+1. 座標変換
+次に、今塗ろうとしているピクセルを「ライトから見たらどこか」という座標に変換する。
+
+`World Space -(ViewMatrix)-> View Space -(ProjMatrix)-> Clip Space`
+
+いまのピクセルの絶対位置(worldPos)とライトから見た場合のViewProjection行例を乗算することで、そのライトから見た場合のClip座標がわかる。
+
+```a.hlsl
+output.posLight = mul(worldPos, LightViewProj);
+```
+
+2. そのClip座標とShadowMapでのUV座標を比較する
+Clip座標と
+
+##### 3. 影を描画する
+
+<img alt="image" src="https://github.com/user-attachments/assets/b002b24f-2f8a-4db2-bae8-59a0fd609462" />
 
 
 ### 余談
