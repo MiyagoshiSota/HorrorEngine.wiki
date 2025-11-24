@@ -11,22 +11,52 @@
 #### Simple Shadow Mapping
 ##### 1. ライト視点でのデプスマップを作成する
 まず、ライト視点での深度をテクスチャに書き込む。
+
 <img alt="image" src="https://github.com/user-attachments/assets/114c4ae7-4c4a-4f6e-80cf-f7a688efab0a" />
 
-##### 2. カメラ視点から見たピクセルと、1のデプスマップとを比較する
-1. 座標変換
-次に、今塗ろうとしているピクセルを「ライトから見たらどこか」という座標に変換する。
+##### 2. カメラ視点から見たピクセル(カレントピクセル)と、1のデプスマップとを比較する
+###### 1. World座標からClip座標への変換
+
+カレントピクセルを「ライトから見たらどこか」というClip座標に変換する。\
+今のピクセルの絶対位置とライトから見た場合のViewProjection行例を乗算することで、そのライトから見た場合のClip座標がわかる。([kwsk](https://github.com/MiyagoshiSota/HorrorEngine/wiki/TechMemo%E2%80%90%E5%BA%A7%E6%A8%99%E7%B3%BB))\
 
 `World Space -(ViewMatrix)-> View Space -(ProjMatrix)-> Clip Space`
-
-いまのピクセルの絶対位置(worldPos)とライトから見た場合のViewProjection行例を乗算することで、そのライトから見た場合のClip座標がわかる。
 
 ```a.hlsl
 output.posLight = mul(worldPos, LightViewProj);
 ```
 
-2. そのClip座標とShadowMapでのUV座標を比較する
-Clip座標と
+###### 2. Clip座標からUV座標への変換
+
+現状の座標はClip座標なので、NDCに変換後、UV座標に変換する。
+
+`Clip --> NDC --> UV`
+
+```a.hlsl
+    // 射影変換後の座標にする (w除算)
+    float3 projCoords = posLight.xyz / posLight.w;
+
+    // NDC座標(-1~1) を UV座標(0~1) に変換
+    // DX12のUVは左上原点、Y下向きなのでYを反転
+    projCoords.x = projCoords.x * 0.5 + 0.5;
+    projCoords.y = -projCoords.y * 0.5 + 0.5;
+```
+
+###### 3. ShadowMapの深度値とカレントピクセルの深度値を比較
+ShadowMapから取得した深度値と、カレントピクセルでの深度値(Lightからの深度値)を比較する。
+
+```a.hlsl
+    // ShadowMapから深度を取得
+    float closestDepth = g_shadowMap.Sample(g_Sampler, projCoords.xy).r;
+
+    // カレントピクセルの深度
+    float currentDepth = projCoords.z;
+
+    // 比較
+    float shadow = (currentDepth > closestDepth) ? 0.0 : 1.0;
+```
+###### 4. 結果
+
 
 ##### 3. 影を描画する
 
