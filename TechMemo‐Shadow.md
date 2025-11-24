@@ -18,7 +18,7 @@
 ###### 1. World座標からClip座標への変換
 
 カレントピクセルを「ライトから見たらどこか」というClip座標に変換する。\
-今のピクセルの絶対位置とライトから見た場合のViewProjection行例を乗算することで、そのライトから見た場合のClip座標がわかる。([kwsk](https://github.com/MiyagoshiSota/HorrorEngine/wiki/TechMemo%E2%80%90%E5%BA%A7%E6%A8%99%E7%B3%BB))\
+今のピクセルの絶対位置とライトから見た場合のViewProjection行例を乗算することで、そのライトから見た場合のClip座標がわかる。([kwsk](https://github.com/MiyagoshiSota/HorrorEngine/wiki/TechMemo%E2%80%90%E5%BA%A7%E6%A8%99%E7%B3%BB))
 
 `World Space -(ViewMatrix)-> View Space -(ProjMatrix)-> Clip Space`
 
@@ -56,7 +56,7 @@ ShadowMapから取得した深度値と、カレントピクセルでの深度�
     float shadow = (currentDepth > closestDepth) ? 0.0 : 1.0;
 ```
 ###### 4. 影の描画
-Loに対してShadowFactorをかける。\
+Loに対してShadowFactorをかける。
 ```a.hlsl
     float3 color = ambient + Lo * shadowFactor + emissive;
 	
