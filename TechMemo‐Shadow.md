@@ -55,13 +55,34 @@ ShadowMapから取得した深度値と、カレントピクセルでの深度�
     // 比較
     float shadow = (currentDepth > closestDepth) ? 0.0 : 1.0;
 ```
-###### 4. 結果
-
-
-##### 3. 影を描画する
+###### 4. 影の描画
+Loに対してShadowFactorをかける。\
+```a.hlsl
+    float3 color = ambient + Lo * shadowFactor + emissive;
+	
+    return float4(color, albedoSample.a);
+```
 
 <img alt="image" src="https://github.com/user-attachments/assets/b002b24f-2f8a-4db2-bae8-59a0fd609462" />
 
+###### 問題点
+ShadowAcneが出ちゃう。\
+画像ペシ
+
+###### 解決策
+バイアスをかけてあげる。
+[ShadowScneについて](https://www.project-asura.com/articles/d3d11/d3d11_008.html)
+
+```a.hlsl
+    // 比較 (Shadow Acne対策のバイアスを入れる)
+    float bias = 0.005; // 調整が必要な値
+    float shadow = (currentDepth - bias > closestDepth) ? 0.0 : 1.0;
+
+    return shadow;
+```
+画像ペシ
+
+#### Simple Shadow Mapping
 
 ### 余談
 ラスタライズベースの環境での、Shadow Mapping以外のShadow実装法
