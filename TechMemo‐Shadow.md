@@ -14,8 +14,7 @@
 
 <img alt="image" src="https://github.com/user-attachments/assets/114c4ae7-4c4a-4f6e-80cf-f7a688efab0a" />
 
-##### 2. カメラ視点から見たピクセル(カレントピクセル)と、1のデプスマップとを比較する
-###### 1. World座標からClip座標への変換
+##### 2. World座標からClip座標への変換
 
 カレントピクセルを「ライトから見たらどこか」というClip座標に変換する。\
 今のピクセルの絶対位置とライトから見た場合のViewProjection行例を乗算することで、そのライトから見た場合のClip座標がわかる。([kwsk](https://github.com/MiyagoshiSota/HorrorEngine/wiki/TechMemo%E2%80%90%E5%BA%A7%E6%A8%99%E7%B3%BB))
@@ -26,7 +25,7 @@
 output.posLight = mul(worldPos, LightViewProj);
 ```
 
-###### 2. Clip座標からUV座標への変換
+##### 3. Clip座標からUV座標への変換
 
 現状の座標はClip座標なので、NDCに変換後、UV座標に変換する。
 
@@ -42,7 +41,7 @@ output.posLight = mul(worldPos, LightViewProj);
     projCoords.y = -projCoords.y * 0.5 + 0.5;
 ```
 
-###### 3. ShadowMapの深度値とカレントピクセルの深度値を比較
+##### 4. ShadowMapの深度値とカレントピクセルの深度値を比較
 ShadowMapから取得した深度値と、カレントピクセルでの深度値(Lightからの深度値)を比較する。
 
 ```a.hlsl
@@ -55,7 +54,7 @@ ShadowMapから取得した深度値と、カレントピクセルでの深度�
     // 比較
     float shadow = (currentDepth > closestDepth) ? 0.0 : 1.0;
 ```
-###### 4. 影の描画
+##### 5. 影の描画
 Loに対してShadowFactorをかける。
 ```a.hlsl
     float3 color = ambient + Lo * shadowFactor + emissive;
@@ -65,11 +64,11 @@ Loに対してShadowFactorをかける。
 
 <img alt="image" src="https://github.com/user-attachments/assets/b002b24f-2f8a-4db2-bae8-59a0fd609462" />
 
-###### ShadowAcneの問題
+##### ShadowAcneの問題
 ShadowAcneが出ちゃう。\
 画像ペシ
 
-###### ShadowAcneの解決策
+##### ShadowAcneの解決策
 バイアスをかけてあげる。
 [ShadowScneについて](https://www.project-asura.com/articles/d3d11/d3d11_008.html)
 
@@ -83,10 +82,13 @@ ShadowAcneが出ちゃう。\
 画像ペシ
 
 ただやりすぎるとピーターパン現象が起きちゃうよ。\
+
 画像ペシ
 
-###### エイリアシングの問題
+だから、この「ピーターパニング(影が浮く現象)」と「シャドウアクネ(縞模様)」のバランスを取る値を探していく必要があるよねと言うお話。
 
+###### エイリアシングの問題
+ジャギジャギしているのがわかると思う。
 
 ###### エイリアシングの解決策
 
