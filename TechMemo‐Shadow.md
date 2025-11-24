@@ -65,11 +65,11 @@ Loに対してShadowFactorをかける。
 
 <img alt="image" src="https://github.com/user-attachments/assets/b002b24f-2f8a-4db2-bae8-59a0fd609462" />
 
-###### 問題点
+###### ShadowAcneの問題
 ShadowAcneが出ちゃう。\
 画像ペシ
 
-###### 解決策
+###### ShadowAcneの解決策
 バイアスをかけてあげる。
 [ShadowScneについて](https://www.project-asura.com/articles/d3d11/d3d11_008.html)
 
@@ -82,7 +82,13 @@ ShadowAcneが出ちゃう。\
 ```
 画像ペシ
 
-#### Simple Shadow Mapping
+ただやりすぎるとピーターパン現象が起きちゃうよ。\
+画像ペシ
+
+###### エイリアシングの問題
+
+
+###### エイリアシングの解決策
 
 ### 余談
 ラスタライズベースの環境での、Shadow Mapping以外のShadow実装法
