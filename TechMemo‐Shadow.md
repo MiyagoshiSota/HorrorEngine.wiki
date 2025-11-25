@@ -61,16 +61,17 @@ Loに対してShadowFactorをかける。
 	
     return float4(color, albedoSample.a);
 ```
-
-<img alt="image" src="https://github.com/user-attachments/assets/b002b24f-2f8a-4db2-bae8-59a0fd609462" />
+<img alt="Result1" src="https://github.com/user-attachments/assets/fa1b7f22-d2c6-4816-a3eb-22b02edeb45a" />
 
 ##### ShadowAcneの問題
-ShadowAcneが出ちゃう。\
-画像ペシ
+ShadowAcneが出ちゃう。
+
+<img alt="ShadowAcne" src="https://github.com/user-attachments/assets/35c4a3c6-c992-402b-95dd-44684aa3f904" />
 
 ##### ShadowAcneの解決策
 バイアスをかけてあげる。
-[ShadowScneについて](https://www.project-asura.com/articles/d3d11/d3d11_008.html)
+
+[ShadowAcneについてとその解決法](https://www.project-asura.com/articles/d3d11/d3d11_008.html)
 
 ```a.hlsl
     // 比較 (Shadow Acne対策のバイアスを入れる)
@@ -79,13 +80,13 @@ ShadowAcneが出ちゃう。\
 
     return shadow;
 ```
-画像ペシ
+<img alt="image" src="https://github.com/user-attachments/assets/5a2ff918-03eb-4eb2-89e0-2875601563ac" />
 
-ただやりすぎるとピーターパン現象が起きちゃうよ。\
+ただやりすぎるとピーターパン現象が起きちゃうので注意が必要。
 
-画像ペシ
+<img alt="PeaterPan" src="https://github.com/user-attachments/assets/81c2b7ae-db75-49a6-8630-89984af9c34d" />
 
-だから、この「ピーターパニング(影が浮く現象)」と「シャドウアクネ(縞模様)」のバランスを取る値を探していく必要があるよねと言うお話。
+だから、この「ピーターパニング(影が浮く現象)」と「シャドウアクネ(縞模様)」のバランスを取る値を探していく必要があるよと言うお話。
 
 ###### エイリアシングの問題
 ジャギジャギしているのがわかると思う。
