@@ -2,6 +2,7 @@
 より最適な多層的な半透明オブジェクトの影色の乗算を目的に現在行われている半透明オブジェクトの影描画手法をまとめる
 
 ## 半透明オブジェクトの描画について
+[OpenGL OIT Introduction](https://learnopengl.com/Guest-Articles/2020/OIT/Introduction)
 
 ## 半透明オブジェクトの影描画について
 ### リスト圧縮系（データ構造を工夫する派）
