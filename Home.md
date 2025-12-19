@@ -15,6 +15,8 @@ Task / WorkFlow / Work / Day 構造を備えたゲームエンジンです。
 GUIにより、開発者はシーン上にオブジェクトを置き、
 エディタから Task → WorkFlow → Work を組み合わせるだけでゲームを作れます。
 
+詳しくは[Core](https://github.com/MiyagoshiSota/HorrorEngine/wiki/Core)を見てください。
+
 ## 機能
 
 このエンジンは、ホラーゲーム特有の雰囲気や体験を生み出すために、以下の主要機能の実装を目指しています。
