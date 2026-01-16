@@ -49,11 +49,4 @@ RTを切り替えたら、必ずセットでViewPortとScissorRectも切り替�
 	cmdList->OMSetRenderTargets(1, sceneColorRTVHandle, FALSE, &sceneDepthRHandle);
 ```
 
-## DefaulGameobjectのサイズがでかすぎる
-デフォルトで用意しているGameObjectのサイズが大きすぎたのでbug fix
-
-<img alt="image" src="https://github.com/user-attachments/assets/0895c7ef-9435-42cb-87c8-c4a0eeaf5aeb" />
-
-
-
 
