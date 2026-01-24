@@ -82,6 +82,6 @@ $$
 ---
 
 ## 参考サイト
-[PCIe 4.0 および 5.0 とは何ですか？ - intel](https://www.intel.co.jp/content/www/jp/ja/gaming/resources/what-is-pcie-4-and-why-does-it-matter.html)
-[PCIeとは - わわわIT用語辞典](https://wa3.i-3-i.info/word19584.html)
+[PCIe 4.0 および 5.0 とは何ですか？ - intel](https://www.intel.co.jp/content/www/jp/ja/gaming/resources/what-is-pcie-4-and-why-does-it-matter.html)\
+[PCIeとは - わわわIT用語辞典](https://wa3.i-3-i.info/word19584.html)\
 [PCI_Express - Wikipedia](https://ja.wikipedia.org/wiki/PCI_Express)
