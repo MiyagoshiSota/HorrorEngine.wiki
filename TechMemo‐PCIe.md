@@ -81,16 +81,7 @@ $$
 
 ---
 
-## 6. パフォーマンス分析の視点
-
-アプリケーションのパフォーマンスが出ない場合、以下のどの段階にボトルネックがあるかを見極める必要があります。
-
-1.  **物理層の限界:**
-    * PCIeのリンク速度（Gen4でリンクしているか？）やレーン数（x16で動作しているか？）の問題。
-2.  **プロトコル効率の限界:**
-    * 小さなデータをバラバラに転送していないか？（オーバーヘッド増大）
-3.  **システム/同期の限界 (最重要):**
-    * CPUとGPUの間で「待ち時間（Stall）」が発生していないか？
-    * 理論値と実測値に **桁違いの差（例: 理論0.5ms vs 実測1000ms）** がある場合、帯域幅不足ではなく、この**同期処理（ソフトウェアの実装）**が原因である。
-
-## 
+## 参考サイト
+[PCIe 4.0 および 5.0 とは何ですか？ - intel](https://www.intel.co.jp/content/www/jp/ja/gaming/resources/what-is-pcie-4-and-why-does-it-matter.html)
+[PCIeとは - わわわIT用語辞典](https://wa3.i-3-i.info/word19584.html)
+[PCI_Express - Wikipedia](https://ja.wikipedia.org/wiki/PCI_Express)
